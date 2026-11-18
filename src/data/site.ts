@@ -6,7 +6,7 @@ export const site = {
   title: 'Ph.D. Student, Computational Biology & Bioinformatics',
   affiliation: 'Yale University',
   description:
-    'Xin (Allen) Wang is a Ph.D. student at Yale University working on AI scientists, recursive self-improvement (RSI), and bio foundation models.',
+    'Xin (Allen) Wang is a Ph.D. student at Yale University working on AI scientists, autoresearch, and bio foundation models.',
   email: 'allen.wang.xw532@yale.edu',
   cvPdf: '/files/Xin_Wang_CV.pdf',
   photo: '/images/profile.jpg',
