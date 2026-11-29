@@ -118,6 +118,8 @@ a:hover { color: var(--accent-strong); text-decoration-color: currentColor; }
 .site-header nav ul { display: flex; gap: .1rem; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; }
 .site-header nav a { display: block; color: var(--text-secondary); white-space: nowrap; border-radius: 6px; padding: .35rem .6rem; font-size: .93rem; font-weight: 500; text-decoration: none; }
 .site-header nav a:hover { color: var(--text-primary); background: color-mix(in srgb, var(--text-secondary) 10%, transparent); }
+/* The ul scrolls horizontally, which would clip an outside focus ring. */
+.site-header nav a:focus-visible { outline-offset: -2px; }
 .site-header nav a[aria-current] { color: var(--accent-strong); background: var(--accent-soft); }
 .theme-toggle { grid-area: toggle; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; margin-left: .2rem;
   border: 1px solid var(--border); background: var(--surface-1); color: var(--text-secondary); border-radius: 8px; cursor: pointer; }
@@ -130,7 +132,7 @@ a:hover { color: var(--accent-strong); text-decoration-color: currentColor; }
   :root:not([data-theme="light"]) .theme-toggle .when-light { display: none; }
 }
 @media (max-width: 520px) {
-  .site-header .bar { grid-template-columns: 1fr auto; grid-template-areas: "brand toggle"; }
+  .site-header .bar { grid-template-columns: 1fr auto; grid-template-areas: "brand toggle" "nav nav"; padding-top: .5rem; padding-bottom: .35rem; }
   .site-header nav { justify-self: start; margin-left: -.6rem; }
 }
 .site-footer { border-top: 1px solid var(--border); color: var(--text-muted); font-size: .85rem; }
