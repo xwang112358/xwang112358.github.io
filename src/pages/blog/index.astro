@@ -18,7 +18,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', year: '
           <article class="card">
             <time datetime={post.data.date.toISOString()}>{fmt(post.data.date)}</time>
             <h2>
-              <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+              <a href={post.data.link ?? `/blog/${post.id}/`}>{post.data.title}</a>
             </h2>
             <p>{post.data.description}</p>
             {post.data.tags.length > 0 && (

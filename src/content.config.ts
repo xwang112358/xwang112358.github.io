@@ -10,6 +10,8 @@ const blog = defineCollection({
     date: z.coerce.date(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+    // A post that lives as its own static page (in public/): the blog index links here and no page is generated.
+    link: z.string().optional(),
   }),
 });
 
