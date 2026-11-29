@@ -65,7 +65,7 @@ export const news: { date: string; html: string }[] = [
   },
   {
     date: '2026-06',
-    html: 'Released <a href="https://arxiv.org/abs/2606.12736"><em>Benchmarking AI Agents for Addressing Scientific Challenges Across Scales</em></a> (co-first author) and <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6889798"><em>AI Scientists in Health: Trustworthy Agentic AI for Scientific Inquiry</em></a>.',
+    html: 'Released <a href="https://arxiv.org/abs/2606.12736"><em>Benchmarking AI Agents for Addressing Scientific Challenges Across Scales</em></a> and<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6889798"><em>AI Scientists in Health: Trustworthy Agentic AI for Scientific Inquiry</em></a>.',
   },
   {
     date: '2025-08',
