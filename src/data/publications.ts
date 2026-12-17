@@ -23,6 +23,7 @@ export const publications: Publication[] = [
     badge: 'ICLR 2027',
     year: 2027,
     status: 'published',
+    selected: 4,
     links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2611.33812' }],
   },
   {
@@ -45,7 +46,7 @@ export const publications: Publication[] = [
     badge: 'SDM 2026',
     year: 2026,
     status: 'published',
-    selected: 4,
+    selected: 5,
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2510.16306' },
       { label: 'Code', href: 'https://github.com/xwang112358/ScaffAug' },
@@ -110,7 +111,7 @@ export const publications: Publication[] = [
     badge: 'NeurIPS 2024',
     year: 2024,
     status: 'published',
-    selected: 5,
+    selected: 6,
     links: [
       { label: 'Paper', href: 'https://proceedings.neurips.cc/paper_files/paper/2024/hash/5f2f8305cd1c5be7e8319aea306388ce-Abstract-Datasets_and_Benchmarks_Track.html' },
       { label: 'arXiv', href: 'https://arxiv.org/abs/2411.09820' },
