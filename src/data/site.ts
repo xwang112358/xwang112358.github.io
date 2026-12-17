@@ -52,6 +52,10 @@ export const featured = [
 // Newest first. Dates are "YYYY-MM" and shown as "Mon YYYY".
 export const news: { date: string; html: string }[] = [
   {
+    date: '2026-12',
+    html: '<a href="https://arxiv.org/abs/2611.33812"><em>KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design</em></a> accepted at <strong>ICLR 2027</strong>.',
+  },
+  {
     date: '2026-09',
     html: '<a href="https://arxiv.org/abs/2510.01632"><em>BioBlobs: Unsupervised Discovery of Functional Substructures</em></a> accepted at <strong>NeurIPS 2026</strong>.',
   },
