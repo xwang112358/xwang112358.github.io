@@ -17,6 +17,15 @@ export const ME = 'Xin Wang';
 
 export const publications: Publication[] = [
   {
+    title: 'KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design',
+    authors: ['Antonia Panescu', 'Xin Wang', 'Haoran Xu', 'Qingyu Chen', 'Carlos Oliver', 'Rex Ying'],
+    venue: 'International Conference on Learning Representations (ICLR)',
+    badge: 'ICLR 2027',
+    year: 2027,
+    status: 'published',
+    links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2611.33812' }],
+  },
+  {
     title: 'BioBlobs: Unsupervised Discovery of Functional Substructures',
     authors: ['Xin Wang', 'Kaiwen Shi', 'Carlos Oliver'],
     venue: 'Advances in Neural Information Processing Systems (NeurIPS)',
